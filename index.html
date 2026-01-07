@@ -1,0 +1,302 @@
+Website
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unrivalled Security | Professional Security Services</title>
+<meta name="description" content="Unrivalled Security provides SIA-licensed door supervisors and stewarding services across Doncaster, expanding to Sheffield and Rotherham. Security you can trust. Presence you can feel." />
+<meta name="theme-color" content="#0b0b0b" />
+
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #0b0b0b;
+    color: #ffffff;
+    line-height: 1.6;
+  }
+  .container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+  }
+
+  /* Top header with logo */
+  .top-header{
+    padding: 18px 0;
+    border-bottom: 1px solid #1f1f1f;
+    background: rgba(0,0,0,.35);
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    backdrop-filter: blur(10px);
+  }
+  .top-row{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:16px;
+  }
+  .brand{
+    display:flex;
+    align-items:center;
+    gap:14px;
+    text-decoration:none;
+  }
+  .brand img{
+    height: 44px;
+    width: auto;
+    border-radius: 10px;
+    border: 1px solid #222;
+    background:#0b0b0b;
+  }
+  .brand-title{
+    display:flex;
+    flex-direction:column;
+    gap:2px;
+  }
+  .brand-title strong{
+    letter-spacing: 2px;
+    font-size: 13px;
+    text-transform: uppercase;
+  }
+  .brand-title span{
+    font-size: 12px;
+    color: #cfcfcf;
+  }
+  .nav{
+    display:flex;
+    gap:14px;
+    flex-wrap:wrap;
+    font-size:13px;
+  }
+  .nav a{
+    color:#cfcfcf;
+    text-decoration:none;
+    padding:8px 10px;
+    border-radius:10px;
+    border:1px solid transparent;
+  }
+  .nav a:hover{
+    border-color:#222;
+    background:#121212;
+    color:#fff;
+  }
+  .top-cta a{
+    text-decoration:none;
+    font-weight:bold;
+    padding:10px 14px;
+    border-radius:3px;
+    border:1px solid #222;
+    background:#111;
+    color:#fff;
+  }
+  .top-cta a:hover{filter:brightness(1.08);}
+
+  header {
+    background: linear-gradient(135deg, #000000, #1a1a1a);
+    padding: 70px 0 80px;
+    text-align: center;
+  }
+  header h1 {
+    font-size: 48px;
+    letter-spacing: 2px;
+    margin: 18px 0 10px;
+  }
+  header p {
+    font-size: 18px;
+    color: #cccccc;
+    max-width: 820px;
+    margin: 0 auto;
+  }
+
+  /* Optional hero logo badge */
+  .hero-logo{
+    width: min(520px, 92%);
+    margin: 0 auto 10px;
+    border-radius: 10px;
+    border: 1px solid #1f1f1f;
+    box-shadow: 0 18px 60px rgba(0,0,0,.55);
+    display:block;
+  }
+
+  .btn {
+    display: inline-block;
+    margin-top: 26px;
+    padding: 14px 30px;
+    background-color: #c9a14a;
+    color: #000;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 3px;
+  }
+  .btn:hover { filter: brightness(1.07); }
+
+  section {
+    padding: 70px 0;
+    border-bottom: 1px solid #1f1f1f;
+  }
+  h2 {
+    font-size: 34px;
+    margin-bottom: 20px;
+  }
+  .services ul {
+    list-style: none;
+    padding: 0;
+  }
+  .services li {
+    padding: 12px 0;
+    border-bottom: 1px solid #222;
+  }
+  .highlight {
+    color: #c9a14a;
+  }
+  footer {
+    background: #000;
+    padding: 34px 0;
+    text-align: center;
+    font-size: 14px;
+    color: #999;
+  }
+  .contact-box {
+    background: #111;
+    padding: 30px;
+    border-radius: 4px;
+    border: 1px solid #1f1f1f;
+  }
+  .contact-box p {
+    margin: 8px 0;
+  }
+
+  /* Footer logo */
+  .footer-logo{
+    height: 34px;
+    width:auto;
+    opacity:.92;
+    margin-bottom:10px;
+    border-radius:8px;
+    border:1px solid #1f1f1f;
+  }
+
+  @media (max-width: 860px){
+    .nav{display:none;}
+    header h1{font-size:40px;}
+  }
+</style>
+</head>
+
+<body>
+
+<!-- TOP HEADER -->
+<div class="top-header">
+  <div class="container">
+    <div class="top-row">
+      <a class="brand" href="#top">
+        <!-- Put logo.jpg in same folder as index.html -->
+        <img src="logo.jpg" alt="Unrivalled Security logo">
+        <div class="brand-title">
+          <strong>UNRIVALLED SECURITY</strong>
+          <span>Door Supervision & Stewarding | Doncaster</span>
+        </div>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#approach">Approach</a>
+        <a href="#areas">Areas</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="top-cta">
+        <a href="tel:07735119305">Call: 07735 119305</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<header id="top">
+  <div class="container">
+
+    <!-- OPTIONAL: big logo banner in hero.
+         If you don't want it here, delete the next line. -->
+    <img class="hero-logo" src="logo.jpg" alt="Unrivalled Security">
+
+    <h1>UNRIVALLED SECURITY</h1>
+    <p><strong>Professional Security Services You Can Rely On</strong></p>
+    <p>Providing SIA-licensed door supervisors and steward services, delivering calm authority, professionalism, and safety throughout venues and events.</p>
+    <a class="btn" href="tel:07735119305">Call 07735 119305</a>
+  </div>
+</header>
+
+<section id="about">
+  <div class="container">
+    <h2>About Us</h2>
+    <p>
+      Unrivalled Security provides <span class="highlight">SIA-licensed Door Supervisors and Steward Services</span> to venues and events.
+      Our operatives work throughout venues, not just at the entrance, maintaining safety, order, and professionalism at all times.
+    </p>
+    <p>
+      With extensive frontline experience in busy, high-pressure and elevated-risk environments, supported by backgrounds in high-level competitive combat sports,
+      our team operates with discipline, awareness, and control.
+    </p>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="container">
+    <h2>Our Services</h2>
+    <ul>
+      <li>Door Supervision (Internal & External)</li>
+      <li>Steward Services</li>
+      <li>Venue Security – Pubs, Bars & Nightclubs</li>
+      <li>Event Security</li>
+      <li>High-Footfall & Elevated-Risk Cover</li>
+    </ul>
+  </div>
+</section>
+
+<section id="approach">
+  <div class="container">
+    <h2>Our Approach</h2>
+    <p>
+      We believe effective security must be <strong>preventative, proportionate, and professional</strong>.
+      Through strong presence, situational awareness, and clear communication, we deter issues before they escalate.
+    </p>
+    <p>
+      Our priority is to provide a safe and welcoming environment for customers, while giving venue management complete confidence.
+    </p>
+  </div>
+</section>
+
+<section id="areas">
+  <div class="container">
+    <h2>Areas We Cover</h2>
+    <p>
+      • Doncaster (primary coverage)<br>
+      • Ready to expand to Sheffield<br>
+      • Ready to expand to Rotherham
+    </p>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container contact-box">
+    <h2>Contact Us</h2>
+    <p><strong>Phone:</strong> 07735 119305</p>
+    <p><strong>Email:</strong> unrivalled01security@gmail.com</p>
+    <p><strong>Services:</strong> Door Supervision & Steward Services</p>
+    <p class="highlight"><strong>Security you can trust. Presence you can feel.</strong></p>
+  </div>
+</section>
+
+<footer>
+  <!-- Footer logo -->
+  <img class="footer-logo" src="logo.jpg" alt="Unrivalled Security">
+  <p>© Unrivalled Security | Professional Security Services</p>
+</footer>
+
+</body>
+</html>r
